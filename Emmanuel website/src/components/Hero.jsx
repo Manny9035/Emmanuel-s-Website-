@@ -20,7 +20,7 @@ function Terminal() {
         <span className="size-3 rounded-full bg-zinc-700" />
         <span className="ml-3 font-mono text-xs text-zinc-500">zsh — emmanuel</span>
       </div>
-      <pre className="overflow-x-auto p-4 font-mono text-xs leading-relaxed sm:p-5 sm:text-sm">
+      <pre className="overflow-x-auto p-4 font-mono text-xs leading-relaxed sm:p-5 sm:text-sm lg:text-[13px]">
         <code>
           <span className="text-accent">➜</span> <span className="text-sky-400">~/projects</span>{' '}
           <span className="text-zinc-200">cat about.js</span>
@@ -53,12 +53,12 @@ function Terminal() {
   )
 }
 
-// Portrait sits behind the terminal card, which overlaps its lower part.
+// Portrait top-right; the terminal card sits lower-left and only overlaps the photo's bottom corner.
 function Portrait() {
   return (
     <div className="relative">
       <div aria-hidden="true" className="absolute -top-8 right-0 size-56 rounded-full bg-accent/10 blur-3xl" />
-      <div className="relative ml-auto w-[68%] overflow-hidden rounded-2xl border border-line sm:w-[56%] lg:w-[64%]">
+      <div className="relative ml-auto w-[78%] overflow-hidden rounded-2xl border border-line shadow-2xl shadow-black/50 sm:w-[60%] lg:w-[66%]">
         <img
           src={profile.photo}
           alt={`Portrait of ${profile.name}`}
@@ -67,9 +67,8 @@ function Portrait() {
           fetchPriority="high"
           className="aspect-[4/5] w-full object-cover"
         />
-        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/5 to-transparent" />
       </div>
-      <div className="relative -mt-28 sm:-mt-36 lg:-mt-40">
+      <div className="relative -mt-12 w-full sm:-mt-20 sm:w-[78%] lg:w-[82%]">
         <Terminal />
       </div>
     </div>
