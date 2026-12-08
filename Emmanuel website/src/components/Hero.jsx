@@ -53,6 +53,29 @@ function Terminal() {
   )
 }
 
+// Portrait sits behind the terminal card, which overlaps its lower part.
+function Portrait() {
+  return (
+    <div className="relative">
+      <div aria-hidden="true" className="absolute -top-8 right-0 size-56 rounded-full bg-accent/10 blur-3xl" />
+      <div className="relative ml-auto w-[68%] overflow-hidden rounded-2xl border border-line sm:w-[56%] lg:w-[64%]">
+        <img
+          src={profile.photo}
+          alt={`Portrait of ${profile.name}`}
+          width="800"
+          height="1000"
+          fetchPriority="high"
+          className="aspect-[4/5] w-full object-cover"
+        />
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/5 to-transparent" />
+      </div>
+      <div className="relative -mt-28 sm:-mt-36 lg:-mt-40">
+        <Terminal />
+      </div>
+    </div>
+  )
+}
+
 export default function Hero() {
   return (
     <section id="top" className="mx-auto max-w-6xl px-5 pt-16 pb-20 sm:px-8 sm:pt-24 sm:pb-28">
@@ -96,7 +119,7 @@ export default function Hero() {
           </ul>
         </div>
 
-        <Terminal />
+        <Portrait />
       </div>
     </section>
   )

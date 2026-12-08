@@ -10,6 +10,7 @@ export const profile = {
   github: 'https://github.com/Manny9035',
   linkedin: 'https://linkedin.com/in/emmanuel-mukanku-169383327',
   resume: '/resume.pdf',
+  photo: '/images/emmanuel.jpg',
 }
 
 export const techStack = [
