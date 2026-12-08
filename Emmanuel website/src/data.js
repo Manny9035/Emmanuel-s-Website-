@@ -56,10 +56,10 @@ export const projects = [
     description:
       'An AI scam and phishing checker, delivered as a web app and an Android app, with a Python FastAPI backend.',
     tags: ['React', 'React Native', 'Expo', 'Python', 'FastAPI', 'AI'],
-    role: 'Full stack developer', // TODO: your role on the team
-    image: null,
+    role: 'Full stack developer',
+    image: '/images/ubusela-secure.jpg',
     demo: null, // TODO: [demo link]
-    github: "https://github.com/O-twist/ScamShield-AI.git", // TODO: [GitHub link]
+    github: "https://github.com/O-twist/ScamShield-AI.git",
     gradient: 'from-emerald-500/40 via-teal-600/30 to-cyan-700/40',
   },
   {
@@ -69,7 +69,7 @@ export const projects = [
     description:
       'A mobile-friendly web marketplace that connects rural farmers with urban buyers to improve market access, support fair pricing and reduce waste.',
     tags: [], // TODO: [confirm stack]
-    image: null,
+    image: '/images/agri-market.jpg',
     demo: null, // TODO: [demo link]
     github: "https://github.com/Spartans-01/AgriMarket.git", // TODO: [GitHub link]
     gradient: 'from-lime-500/40 via-green-600/30 to-emerald-800/40',
